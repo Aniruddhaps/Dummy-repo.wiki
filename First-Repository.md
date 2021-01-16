@@ -1,1 +1,4 @@
-Welcome to the Dummy-repo wiki!
+# Engineering Exploration
+##  Aniruddha 
+### Dharwad
+machine
